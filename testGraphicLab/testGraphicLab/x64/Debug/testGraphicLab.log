@@ -1,0 +1,31 @@
+﻿  Camera.cpp
+  LandscapeGeneration.cpp
+  Object.cpp
+  Rain.cpp
+C:\programs\testGraphicLab\testGraphicLab\Object.cpp(62,35): warning C4267: аргумент: преобразование из "size_t" в "GLsizei"; возможна потеря данных
+  Shader.cpp
+  Skybox.cpp
+  Source.cpp
+C:\programs\testGraphicLab\testGraphicLab\Controller.h(12,17): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\programs\testGraphicLab\testGraphicLab\Controller.h(13,17): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\programs\testGraphicLab\testGraphicLab\Controller.h(17,19): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\programs\testGraphicLab\testGraphicLab\Controller.h(18,19): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\programs\testGraphicLab\testGraphicLab\Controller.h(19,13): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+C:\programs\testGraphicLab\testGraphicLab\Controller.h(20,13): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Source.cpp")
+  
+  Texture.cpp
+  Создание кода...
+  testGraphicLab.vcxproj -> C:\programs\testGraphicLab\x64\Debug\testGraphicLab.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
